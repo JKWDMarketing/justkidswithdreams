@@ -59,7 +59,7 @@ python3 -m http.server 8000
 - [ ] `og:image` in allen Seiten auf die absolute Adresse setzen, z. B. `https://www.DOMAIN.de/assets/img/13_link-vorschau-1200x630.jpg`
 - [ ] `robots.txt` auf `Allow: /` umstellen (derzeit sind Suchmaschinen ausgesperrt)
 - [x] Investorenseite rechtlich geprüft (Zinsstaffel 5/6/7 %)
-- [x] Investorenseite auf Campus Wuppertal umgestellt (Dezember 2026), Ziel 900.000 €, passwortgeschützt (Inhalt verschlüsselt im Code, Passwort nur persönlich weitergeben)
+- [x] Investorenseite auf Campus Wuppertal umgestellt (Dezember 2026), Ziel 1.200.000 €, passwortgeschützt (Inhalt verschlüsselt im Code, Passwort nur persönlich weitergeben)
 - [ ] Investorenseite: Stand (FINANZIERT, INVESTOREN, Datum) pflegen. Achtung: Der Inhalt ist verschlüsselt und lässt sich nicht direkt im HTML ändern, Änderungen über das Build-Skript bzw. Claude
 - [ ] Vertragsunterlagen der Darlehen an den neuen Zweck (Start Campus Wuppertal) anpassen
 - [ ] Freigaben: Partnernennungen und Logos (schriftlich abgelegt), Paritätischer-Mitgliedslogo NRW
